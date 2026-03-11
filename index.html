@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Ultimate YouTube to MP3</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#0f172a;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+
+.box{
+background:#1e293b;
+padding:40px;
+border-radius:12px;
+text-align:center;
+width:400px;
+}
+
+input{
+width:100%;
+padding:12px;
+border-radius:6px;
+border:none;
+margin-top:10px;
+}
+
+button{
+margin-top:15px;
+padding:12px;
+width:100%;
+background:#22c55e;
+border:none;
+border-radius:8px;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#16a34a;
+}
+
+a{
+display:block;
+margin-top:20px;
+color:#38bdf8;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>YouTube → MP3</h2>
+
+<input id="url" placeholder="Paste YouTube URL">
+
+<button onclick="convert()">Convert</button>
+
+<a id="download"></a>
+
+</div>
+
+<script>
+
+function convert(){
+
+let url=document.getElementById("url").value;
+
+let api="https://api.vevioz.com/api/button/mp3/";
+
+document.getElementById("download").innerHTML=
+'<iframe src="'+api+url+'" width="100%" height="80" frameborder="0"></iframe>';
+
+}
+
+</script>
+
+</body>
+
+</html>
